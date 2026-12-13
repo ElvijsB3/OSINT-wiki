@@ -10,6 +10,7 @@ Here I collect useful for OSINT tools, links (articles, videos, etc.) and websit
  - https://app.sndbox.com/
  - https://knowem.com/
  - https://pipl.com/
+ - https://usersearch.com/ — Username, email and phone research with premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid.
  - https://www.dnsleaktest.com/
  - https://stalkface.com/en/
  - https://searchusers.com/
